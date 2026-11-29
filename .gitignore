@@ -1,0 +1,6 @@
+venvotoliths/
+__pycache__/
+*.ply
+*.obj
+*.stl
+*.zip

@@ -1,0 +1,105 @@
+﻿ID;Common_name;Latin_name;Otolith_L_mm;Otolith_l_mm;Otolith_h_mm;Otolith_area_mm2;Otolith_volume_mm3;Side;Fish_TL_cm;Fish_W_g;Sex;Maturity;Year;Survey;Resolution_µm;Voltage_KeV;Current_µA;Exposure_ms;Filter;Habitat;Habitat_ordinal
+22ENGRENC004-0331_l;European anchovy;Engraulis encrasilocus;1.54;0.77;0.34;2.01;0.12;left;7.0;2;I;;2022;IBTS;10.0;45;75;120;alu 0.5;Pelagic;0
+22ENGRENC004-0258_l;European anchovy;Engraulis encrasilocus;2.12;0.95;0.34;3.25;0.24;left;9.3;5;F;;2022;IBTS;10.0;45;75;120;alu 0.5;Pelagic;0
+22ENGRENC004-0069_l;European anchovy;Engraulis encrasilocus;2.58;1.22;0.38;5.24;0.52;left;11.0;8;M;;2022;IBTS;10.0;45;75;115;alu 0.5;Pelagic;0
+22ENGRENC004-0050_l;European anchovy;Engraulis encrasilocus;2.94;1.28;0.48;5.95;0.6;left;12.6;12;M;;2022;IBTS;10.0;45;75;115;alu 0.5;Pelagic;0
+22ENGRENC004-0225_l;European anchovy;Engraulis encrasilocus;3.29;1.51;0.65;8.02;0.91;left;15.1;18;F;;2022;IBTS;10.0;45;75;115;alu 0.5;Pelagic;0
+22DICELAB006-0006;European seabass;Dicentrachus labrax;12.2;5.46;1.3;108.11;34.59;right;35.9;493;F;;2022;IBTS;13.0;60;70;80;alu 0.5;Demersal;1
+22DICELAB006-0005_l;European seabass;Dicentrachus labrax;14.26;6.02;1.71;143.17;54.86;left;44.8;914;M;;2022;IBTS;15.0;55;65;95;alu 0.5;Demersal;1
+22DICELAB006-0010_l;European seabass;Dicentrachus labrax;15.25;5.83;2.04;149.32;58.82;left;49.6;1214;M;;2022;IBTS;15.0;55;65;95;alu 0.5;Demersal;1
+22DICELAB006-0009_l;European seabass;Dicentrachus labrax;16.26;6.63;1.82;193.34;85.25;left;55.6;1527;M;;2022;IBTS;16.0;55;65;95;alu 0.5;Demersal;1
+22DICELAB006-0012_l;European seabass;Dicentrachus labrax;18.02;8.07;1.79;266.54;119.49;left;65.7;3180;F;;2022;IBTS;18.0;55;65;95;alu 0.5;Demersal;1
+CGFS14-T4-0014_l;Brill;Scophtalmus rhombus;3.78;3.01;0.54;18.28;2.67;left;21.0;175;F;1.0;2021;CGFS;10.0;55;65;95;alu 0.5;Benthic;2
+CGFS14-T4-0012_l;Brill;Scophtalmus rhombus;5.37;3.61;0.9;33.65;6.84;left;24.0;568;F;1.0;2021;CGFS;10.0;55;70;85;alu 0.5;Benthic;2
+CGFS14-T4-0004_l;Brill;Scophtalmus rhombus;5.58;3.75;0.77;35.51;6.96;left;31.0;472;F;2.0;2021;CGFS;10.0;56;70;85;alu 0.5;Benthic;2
+CGFS14-T4-0003_l;Brill;Scophtalmus rhombus;7.35;5.27;1.32;68.75;19.69;left;41.0;841;M;2.0;2021;CGFS;10.0;56;70;85;alu 0.5;Benthic;2
+EVHOE19#SCOP-RHO#6_l;Brill;Scophtalmus rhombus;7.55;5.51;1.23;68.93;21.51;left;59.0;3580;F;2.0;2021;CGFS;10.0;56;70;85;alu 0.5;Benthic;2
+TRACTRA_V0472_E0143;Atlantic horse mackerel;Trachurus trachurus;2.63;1.43;0.39;6.07;0.65;right;6.1;2;I;;2021;CGFS;10.0;50;115;60;alu 0.5;Pelagic;0
+TRACTRA_V0449_E0193;Atlantic horse mackerel;Trachurus trachurus;7.46;3.65;0.85;41.34;9.17;left;14.9;24;I;;2021;CGFS;15.0;60;92;100;alu 1;Pelagic;0
+TRACTRA_V0401_E0007;Atlantic horse mackerel;Trachurus trachurus;10.2;5.07;1.24;79.11;24.52;right;20.5;80;F;1.0;2021;CGFS;15.0;50;115;60;alu 0.5;Pelagic;0
+TRACTRA_V0418_E0015;Atlantic horse mackerel;Trachurus trachurus;9.15;4.03;1.14;57.37;15.5;right;30.4;259;F;2.0;2021;CGFS;15.0;60;92;100;alu 1;Pelagic;0
+TRACTRA_V0393_E0171;Atlantic horse mackerel;Trachurus trachurus;10.95;4.87;1.33;84.23;25.25;right;39.4;521;F;1.0;2021;CGFS;15.0;60;92;100;alu 1;Pelagic;0
+22MELAEEG004-0002;Haddock;Melanogrammus aeglefinus;7.81;2.96;1.3;49.62;14.19;left;14.2;31;I;;2022;IBTS;10.0;55;65;95;alu 0.5;Demersal;1
+22MELAEEG004-0236;Haddock;Melanogrammus aeglefinus;13.27;4.69;1.95;125.3;62.97;left;28.7;234;M;;2022;IBTS;13.0;65;75;105;alu 1;Demersal;1
+22MELAEEG004-0140;Haddock;Melanogrammus aeglefinus;18.44;6.01;2.72;210.66;132.65;left;44.9;851;F;;2022;IBTS;19.0;65;75;105;alu 1;Demersal;1
+22MELAEEG004-0294;Haddock;Melanogrammus aeglefinus;17.89;6.71;2.83;237.03;152.25;left;56.7;1970;F;;2022;IBTS;18.0;65;75;105;alu 1;Demersal;1
+22MELAEEG004-0112;Haddock;Melanogrammus aeglefinus;23.7;8.24;2.76;368.87;263.57;left;73.2;3940;F;;2022;IBTS;23.0;65;75;105;alu 1;Demersal;1
+IBTS12-PLATFLE-0006_l;European flounder;Platichtys flesus;4.76;2.72;0.65;22.87;3.75;left;21.0;97;M;3.0;2022;IBTS;10.0;58;70;80;alu 0.5;Benthic;2
+IBTS12-PLATFLE-0045_r;European flounder;Platichtys flesus;4.73;2.93;0.88;25.94;4.82;right;27.0;196;M;3.0;2022;IBTS;10.0;55;70;88;alu 0.5;Benthic;2
+IBTS12-PLATFLE-0104_l;European flounder;Platichtys flesus;6.27;3.96;0.89;45.34;10.94;left;33.0;452;F;3.0;2022;IBTS;10.0;58;70;80;alu 0.5;Benthic;2
+IBTS12-PLATFLE-0032_l;European flounder;Platichtys flesus;7.33;4.27;1.13;60.42;16.14;left;38.0;690;F;3.0;2022;IBTS;10.0;58;70;80;alu 0.5;Benthic;2
+IBTS12-PLATFLE-0066_l;European flounder;Platichtys flesus;5.78;4.25;0.85;46.51;11.63;left;40.0;854;F;2.0;2022;IBTS;10.0;60;70;80;alu 0.5;Benthic;2
+23CHELLUC051-0041_l;Tub gurnard;Chelidonichthys lucerna;2.02;1.58;0.37;5.49;0.55;left;10.8;7;I;;2022;IBTS;10.0;50;89;80;alu 0.5;Benthic;2
+23CHELLUC051-0001_l;Tub gurnard;Chelidonichthys lucerna;2.8;2.04;0.41;9.11;1.03;left;14.7;30;F;;2022;IBTS;10.0;50;80;85;alu 0.5;Benthic;2
+23CHELLUC051-0022_l;Tub gurnard;Chelidonichthys lucerna;3.24;2.5;0.44;12.37;1.38;left;19.2;59;F;;2022;IBTS;10.0;50;89;80;alu 0.5;Benthic;2
+23CHELLUC051-0010_l;Tub gurnard;Chelidonichthys lucerna;3.92;3.48;0.56;23.69;3.67;left;26.8;182;F;;2022;IBTS;10.0;50;89;80;alu 0.5;Benthic;2
+23CHELLUC051-0014_l;Tub gurnard;Chelidonichthys lucerna;4.63;3.67;0.82;30.03;6.02;left;29.7;264;M;;2022;IBTS;10.0;50;89;80;alu 0.5;Benthic;2
+22CHELCUC001-0110_r;Red gurnard;Chelidonichthys cuculus;2.37;1.69;0.48;6.72;0.81;right;10.2;10;I;;2022;IBTS;10.0;56;70;85;alu 0.5;Benthic;2
+22CHELCUC001-0041_l;Red gurnard;Chelidonichthys cuculus;3.1;2.53;0.57;13.3;2.03;left;18.9;58;F;;2022;IBTS;10.0;58;70;85;alu 0.5;Benthic;2
+22CHELCUC001-0087_l;Red gurnard;Chelidonichthys cuculus;4.19;3.36;0.59;23.62;4.03;left;27.6;206;F;;2022;IBTS;10.0;60;70;80;alu 0.5;Benthic;2
+22CHELCUC001-0147;Red gurnard;Chelidonichthys cuculus;5.48;3.98;0.92;36.44;8.08;right;40.1;588;F;;2022;IBTS;10.0;60;70;80;alu 0.5;Benthic;2
+22CHELCUC001-0158_l;Red gurnard;Chelidonichthys cuculus;5.53;4.39;0.92;41.76;9.88;left;44.6;796;F;;2022;IBTS;10.0;60;70;80;alu 0.5;Benthic;2
+22CLUPHAR001-0161_l;Atlantic herring;Clupea harengus;2.74;1.29;0.42;5.97;0.54;left;15.0;20;M;;2022;IBTS;10.0;50;89;80;alu 0.5;Pelagic;0
+22CLUPHAR001-0328;Atlantic herring;Clupea harengus;3.26;1.48;0.52;8.82;0.98;right;18.0;34;F;;2022;IBTS;10.0;50;89;80;alu 0.5;Pelagic;0
+22CLUPHAR001-0362_l;Atlantic herring;Clupea harengus;3.69;1.73;0.62;11.33;1.39;left;23.3;79;M;;2022;IBTS;10.0;50;89;80;alu 0.5;Pelagic;0
+22CLUPHAR001-018_l;Atlantic herring;Clupea harengus;4.78;2.06;0.79;17.52;2.4;left;29.3;168;M;;2022;IBTS;10.0;50;89;80;alu 0.5;Pelagic;0
+22CLUPHAR001-0105_l;Atlantic herring;Clupea harengus;4.73;2.38;0.84;20.23;2.98;left;31.8;201;F;;2022;IBTS;10.0;50;89;80;alu 0.5;Pelagic;0
+22LIMALIM002-0001_l;Common dab;Limanda limanda;2.38;1.52;0.46;6.27;0.67;left;9.0;9;I;;2021;CGFS;10.0;55;80;80;alu 0.5;Benthic;2
+PENLYT3-2013LIMALIM131_l;Common dab;Limanda limanda;3.74;2.5;0.7;15.48;2.48;left;15.0;40;F;;2021;CGFS;10.0;55;80;80;alu 0.5;Benthic;2
+PENLYT3-2013LIMALIM128_l;Common dab;Limanda limanda;4.19;2.95;0.92;22.01;4.46;left;20.0;94;F;;2021;CGFS;10.0;60;70;80;alu 0.5;Benthic;2
+PENLYT3-2013-LIMALIM140_l;Common dab;Limanda limanda;4.26;2.77;0.75;20.58;3.92;left;24.0;141;M;;2021;CGFS;10.0;60;70;80;alu 0.5;Benthic;2
+COMOR2012-LIMALIM42_l;Common dab;Limanda limanda;5.5;3.33;0.88;31.62;6.84;left;28.0;252;M;2.0;2021;CGFS;10.0;60;70;80;alu 0.5;Benthic;2
+EVHOE20#MICR-KIT#0003_l;Lemon sole;Microstomus kitt;2.33;1.21;0.44;5.66;0.68;left;15.4;46;I;;2022;CGFS;10.0;54;76;80;alu 0.5;Benthic;2
+EVHOE20#MICR-KIT#0073_l;Lemon sole;Microstomus kitt;2.68;1.8;0.7;9.19;1.42;left;20.0;83;M;2.0;2022;CGFS;10.0;56;75;75;alu 0.5;Benthic;2
+EVHOE20#MICR-KIT#0100_l;Lemon sole;Microstomus kitt;2.66;1.56;0.54;7.72;1.03;left;27.0;235;F;2.0;2022;CGFS;10.0;56;75;75;alu 0.5;Benthic;2
+EVHOE20#MICR-KIT#0164_l;Lemon sole;Microstomus kitt;2.7;1.98;0.55;9.96;1.55;left;33.0;462;F;2.0;2022;CGFS;10.0;50;75;95;alu 0.5;Benthic;2
+EVHOE20#MICR-KIT#0104_l;Lemon sole;Microstomus kitt;3.74;2.03;0.75;16.06;2.98;left;40.7;767;F;2.0;2022;CGFS;10.0;58;70;80;alu 0.5;Benthic;2
+SCOMSCO_V0393_D0856_r;Atlantic mackerel;Scomber scombrus;2.4;0.85;0.3;3.47;0.22;right;16.3;28;I;;2021;CGFS;10.0;45;75;115;alu 0.5;Pelagic;0
+SCOMSCO_V0393_D0831_l;Atlantic mackerel;Scomber scombrus;3.08;1.22;0.36;5.96;0.4;left;22.0;82;F;2.0;2021;CGFS;10.0;45;75;115;alu 0.5;Pelagic;0
+SCOMSCO_V0393_D0901_r;Atlantic mackerel;Scomber scombrus;4.82;1.68;0.51;12.99;1.27;right;38.1;490;F;2.0;2021;CGFS;10.0;45;75;115;alu 0.5;Pelagic;0
+22MERLMNG004-0230;Whiting;Merlangius merlangus;6.04;2.0;0.8;21.77;4.58;right;10.0;7;I;;2022;IBTS;10.0;58;70;85;alu 0.5;Demersal;1
+22MERLMNG004-0586;Whiting;Merlangius merlangus;11.76;3.43;1.26;67.6;20.66;left;20.1;62;M;;2022;IBTS;12.0;58;70;80;alu 0.5;Demersal;1
+22MERLMNG004-0678;Whiting;Merlangius merlangus;18.34;5.37;1.77;166.44;76.73;left;32.7;287;F;;2022;IBTS;18.0;58;70;80;alu 0.5;Demersal;1
+22GADUMOR003-0010;Atlantic cod;Gadus morhua;6.93;2.91;0.99;37.2;9.46;right;15.6;35;F;;2022;IBTS;10.0;58;70;85;alu 0.5;Demersal;1
+22GADUMOR005-0009;Atlantic cod;Gadus morhua;11.24;4.59;1.86;98.63;36.7;right;33.0;333;F;;2022;IBTS;11.0;65;75;105;alu 1;Demersal;1
+22GADUMOR003-0042;Atlantic cod;Gadus morhua;13.72;6.38;2.14;176.52;79.6;right;51.3;1445;F;;2022;IBTS;14.0;65;75;105;alu 1;Demersal;1
+IBTS2015-GADUMOR 182;Atlantic cod;Gadus morhua;16.34;8.2;2.59;243.56;148.2;right;73.0;4245;M;3.0;2022;IBTS;17.0;65;75;105;alu 1;Demersal;1
+IBTS20156GADUMOR 166;Atlantic cod;Gadus morhua;18.54;9.21;3.24;326.33;227.51;right;90.0;7370;M;3.0;2022;IBTS;18.0;65;75;105;alu 1;Demersal;1
+23PLEUPLA051-0297_l;European plaice;Pleuronectes platessa;3.44;2.0;0.61;13.7;2.51;left;10.0;9;I;;2022;IBTS;10.0;55;73;85;alu 0.5;Benthic;2
+23PLEUPLA051-0483;European plaice;Pleuronectes platessa;4.66;3.0;0.66;25.85;5.47;left;20.0;68;I;;2022;IBTS;10.0;55;73;80;alu 0.5;Benthic;2
+23PLEUPLA051-0121;European plaice;Pleuronectes platessa;6.64;4.34;1.28;55.32;16.91;right;29.8;214;F;;2022;IBTS;10.0;55;73;85;alu 0.5;Benthic;2
+23PLEUPLA051-0029_l;European plaice;Pleuronectes platessa;7.54;4.33;1.17;62.02;20.56;left;37.1;450;F;;2022;IBTS;10.0;55;73;85;alu 0.5;Benthic;2
+23PLEUPLA051-0027_l;European plaice;Pleuronectes platessa;8.26;5.0;1.14;79.41;28.46;left;43.5;683;F;;2022;IBTS;10.0;55;73;85;alu 0.5;Benthic;2
+22MULLSUR007-0055_l;Surmullet;Mullus surmuletus;2.42;1.77;0.28;7.26;0.61;left;13.7;32;F;;2022;IBTS;10.0;50;89;80;alu 0.5;Benthic;2
+22MULLSUR007-0016_l;Surmullet;Mullus surmuletus;3.49;2.3;0.37;12.81;1.3;left;21.0;109;M;;2022;IBTS;10.0;50;89;80;alu 0.5;Benthic;2
+22MULLSUR007-0111_l;Surmullet;Mullus surmuletus;3.79;2.65;0.43;16.63;1.88;left;25.3;207;F;;2022;IBTS;10.0;50;89;80;alu 0.5;Benthic;2
+22MULLSUR006-0001_r;Surmullet;Mullus surmuletus;4.35;3.04;0.55;25.37;3.84;right;33.3;499;F;;2022;IBTS;10.0;50;89;80;alu 0.5;Benthic;2
+JFX_08_O_244;John Dory;Zeus faber;1.24;1.1;0.37;2.23;0.17;left;10.0;25;I;;2021;CGFS;10.0;50;75;95;alu 0.5;Demersal;1
+JFX_08_O_124;John Dory;Zeus faber;1.99;1.61;0.54;5.07;0.48;left;23.0;210;M;1.0;2021;CGFS;10.0;50;75;95;alu 0.5;Demersal;1
+JFX_08_O_117_l;John Dory;Zeus faber;2.38;1.72;0.72;6.43;0.7;left;33.0;615;M;2.0;2021;CGFS;10.0;50;75;85;alu 0.5;Demersal;1
+JFX_08_O_118_l;John Dory;Zeus faber;2.79;1.95;0.84;8.77;1.07;left;47.0;1790;F;4.0;2021;CGFS;10.0;50;75;85;alu 0.5;Demersal;1
+22SARDPIL002-0073_l;Sardine;Sardina pilchardus;2.36;1.13;0.33;4.43;0.35;left;14.5;24;M;;2021;CGFS;10.0;50;65;110;alu 0.5;Pelagic;0
+22SARDPIL002-0158;Sardine;Sardina pilchardus;2.57;1.12;0.38;4.91;0.4;right;17.0;40;F;;2021;CGFS;10.0;50;65;110;alu 0.5;Pelagic;0
+22SARDPIL002-0098_l;Sardine;Sardina pilchardus;2.95;1.25;0.43;6.01;0.51;left;19.0;52;F;;2021;CGFS;10.0;50;65;110;alu 0.5;Pelagic;0
+22SARDPIL002-0079_l;Sardine;Sardina pilchardus;3.35;1.37;0.47;7.92;0.76;left;21.5;65;F;;2021;CGFS;10.0;50;70;100;alu 0.5;Pelagic;0
+22SARDPIL002-0102_l;Sardine;Sardina pilchardus;3.15;1.44;0.51;7.92;0.86;left;23.0;81;F;;2021;CGFS;10.0;50;70;95;alu 0.5;Pelagic;0
+22SOLESOL001-0020;Common sole;Solea solea;1.57;1.6;0.53;5.74;0.67;right;11.0;15;F;1.0;2022;CGFS;10.0;55;70;85;alu 0.5;Benthic;2
+22SOLEVUL003-0042;Common sole;Solea solea;2.62;2.45;0.83;12.74;2.56;right;20.4;71;M;;2022;CGFS;10.0;60;70;75;alu 0.5;Benthic;2
+22SOLESOL001-0029;Common sole;Solea solea;4.37;3.96;1.07;37.49;10.2;right;24.6;113;M;;2022;CGFS;10.0;60;70;75;alu 0.5;Benthic;2
+22SOLESOL001-0534;Common sole;Solea solea;5.89;4.72;1.15;55.99;15.71;left;42.0;985;F;;2022;CGFS;10.0;55;73;80;alu 0.5;Benthic;2
+22SOLESOL001-0778;Common sole;Solea solea;6.65;5.22;1.26;68.42;21.73;right;51.0;1525;F;;2022;CGFS;10.0;55;73;80;alu 0.5;Benthic;2
+22SPRASPR001-0345_l;European sprat;Sprattus sprattus;0.94;0.65;0.21;1.1;0.06;left;5.1;1;I;;2022;IBTS;10.0;50;70;95;alu 0.5;Pelagic;0
+22SPRASPR001-0356_l;European sprat;Sprattus sprattus;1.24;0.83;0.28;1.66;0.1;left;6.9;2;M;;2022;IBTS;10.0;50;70;95;alu 0.5;Pelagic;0
+22SPRASPR001-0381_l;European sprat;Sprattus sprattus;1.46;0.88;0.3;2.11;0.14;left;9.7;6;F;;2022;IBTS;10.0;50;70;100;alu 0.5;Pelagic;0
+22SPRASPR001-0218_l;European sprat;Sprattus sprattus;1.65;1.0;0.26;2.66;0.19;left;12.1;10;M;;2022;IBTS;10.0;50;70;100;alu 0.5;Pelagic;0
+22SPRASPR001-0103_l;European sprat;Sprattus sprattus;1.95;1.28;0.45;4.12;0.34;left;14.0;18;M;;2022;IBTS;10.0;50;70;100;alu 0.5;Pelagic;0
+22TRISLUS001-0151;Pouting;Trisopterus luscus;6.01;2.68;1.46;33.53;11.22;left;10.0;10;I;;2022;IBTS;10.0;71;75;85;alu 1;Demersal;1
+22TRISLUS001-0087;Pouting;Trisopterus luscus;7.76;3.36;1.92;63.97;23.45;right;15.6;36;M;;2022;IBTS;10.0;71;75;85;alu 1;Demersal;1
+22TRISLUS001-0035;Pouting;Trisopterus luscus;8.91;3.6;2.28;71.36;36.97;right;20.0;96;M;;2022;IBTS;10.0;71;75;85;alu 1;Demersal;1
+22TRISLUS001-0111;Pouting;Trisopterus luscus;10.04;4.52;3.12;108.62;70.22;left;25.0;189;M;;2022;IBTS;10.0;71;75;85;alu 1;Demersal;1
+22TRISLUS001-0129;Pouting;Trisopterus luscus;12.28;5.62;3.65;149.54;111.86;left;32.0;422;F;;2022;IBTS;12.0;71;75;85;alu 1;Demersal;1
+PENLY2012-SCOPMAX161;Turbot;Scopthalmus maximus;3.07;2.28;0.6;12.6;1.78;right;15.0;76;M;2.0;2021;CGFS;10.0;57;70;80;alu 0.5;Benthic;2
+COMOR2012-SCOPMAX5_l;Turbot;Scopthalmus maximus;6.88;4.44;0.99;53.23;12.86;left;35.0;915;F;2.0;2021;CGFS;12.0;60;70;80;alu 0.5;Benthic;2
+COMOR2011-SCOPMAX8_l;Turbot;Scopthalmus maximus;6.46;4.62;1.2;54.43;15.36;left;45.0;1555;M;2.0;2021;CGFS;11.5;60;70;80;alu 0.5;Benthic;2
+COMOR2011-SCOPMAX5_l;Turbot;Scopthalmus maximus;9.4;6.55;1.29;112.86;39.35;left;54.0;2484;F;4.0;2021;CGFS;11.0;70;80;80;alu 1;Benthic;2
+COMOR2021-SCOPMAX6_l;Turbot;Scopthalmus maximus;11.35;7.14;2.0;145.22;63.58;left;65.0;6400;F;4.0;2021;CGFS;11.3;70;80;80;alu 1;Benthic;2
