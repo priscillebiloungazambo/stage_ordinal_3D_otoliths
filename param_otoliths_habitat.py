@@ -30,23 +30,26 @@ habitat_map = {
     "Zeus faber": "Demersal",                 # Saint-pierre
 }
 
-# 3. Encodage ordinal selon la profondeur dans la colonne d'eau (0 = surface -> 2 = fond marin)
-ordinal_map = {
-    "Pelagic": 0,
-    "Demersal": 1,
-    "Benthic": 2
-}
+# 3. Deux colonnes, selon la consigne de l'encadrante (du fond vers la surface) :
+#    - Habitat_ordinal : le RANG de la classe (0, 1, 2). C'est la classe que le modèle apprend.
+#    - Habitat_valeur  : la POSITION sur l'échelle (0, 1, 5). Elle sert seulement à mesurer
+#      les distances (variance, MAE, MSE) : « pélagique est loin des deux autres ».
+ordinal_map = {"Benthic": 0, "Demersal": 1, "Pelagic": 2}
+valeur_map = {"Benthic": 0, "Demersal": 1, "Pelagic": 5}
 
-# 4. Nettoyage et ajout des deux colonnes selon la convention de nommage du fichier source
+# 4. Nettoyage et ajout des colonnes
 df["Latin_name"] = df["Latin_name"].str.strip()
 df["Habitat"] = df["Latin_name"].map(habitat_map)
 df["Habitat_ordinal"] = df["Habitat"].map(ordinal_map)
+df["Habitat_valeur"] = df["Habitat"].map(valeur_map)
 
-# 5. Vérification qu'aucune ligne n'a été oubliée (doit afficher 0) et affichage de la répartition
+# 5. Vérifications : aucune espèce oubliée (doit afficher 0) et répartition par habitat
 print("Valeurs manquantes :", df["Habitat"].isna().sum())
 print("\nNombre de spécimens par habitat :")
-print(df[["Habitat", "Habitat_ordinal"]].value_counts().sort_index())
+print(df[["Habitat", "Habitat_ordinal", "Habitat_valeur"]].value_counts().sort_index(level=1))
+print("\nNombre d'espèces par habitat :")
+print(df.groupby("Habitat")["Latin_name"].nunique())
 
-# 6. Exportation vers un nouveau fichier CSV
+# 6. Exportation vers un nouveau fichier CSV (le fichier original reste intact)
 df.to_csv("param_otoliths_habitat.csv", sep=";", index=False, encoding="utf-8-sig")
 print("\nTerminé ! Le fichier param_otoliths_habitat.csv a bien été enregistré.")
