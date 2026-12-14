@@ -7,11 +7,9 @@ Original file is located at
     https://colab.research.google.com/drive/1VQZj7RibbfxdWOEnPq3sHv0nc0l-9e5J
 
 # Red Wine : analyse exploratoire des données
-**Priscille Bilounga Zambo – Stage M2 TSI, LISIC (ULCO)**
+**Objectif :** bien connaître les données Red Wine avant la classification, comme dans *Haas & Hüllermeier (2025)*.
 
-Objectif : bien connaître les données Red Wine avant la classification, comme dans Haas & Hüllermeier (2025).
-
-1. Description des données (11 attributs → 1 sortie « qualité »)
+1. Description des données (11 attributs et 1 sortie "qualité")
 2. Répartition des classes de qualité
 3. Relation entre chaque attribut et la qualité
 4. Boîtes à moustaches (boxplots) par niveau de qualité
@@ -210,17 +208,15 @@ lien_qualite = lien_qualite.reindex(lien_qualite['Spearman'].abs().sort_values(a
 lien_qualite
 
 """## 6. Quel est le classifieur dans l'article et dans le code ?
-**Ce n'est pas une forêt aléatoire (Random Forest, RF).** C'est **LightGBM** (*Light Gradient Boosting Machine*) :
+C'est **LightGBM** (*Light Gradient Boosting Machine*) et pas **une forêt aléatoire (Random Forest, RF).**  :
 - Article (partie expériences) : LightGBM, entraîné avec l'entropie croisée, en validation croisée à 10 plis (un MLP est aussi testé en annexe B).
-- Code officiel, fichier `util/uncertainty_experiment.py`, ligne 271 : `clf = LGBMClassifier(random_state=42)`.
+- Code officiel, fichier *util/uncertainty_experiment.py*, ligne 271 : *clf = LGBMClassifier(random_state=42)*.
 
-| | Forêt aléatoire (RF) | LightGBM (gradient boosting) |
-|---|---|---|
-| Arbres | indépendants, construits **en parallèle** | construits **l'un après l'autre** |
-| Principe | chaque arbre vote, on fait la moyenne | chaque arbre **corrige les erreurs** des précédents |
-| Réglages dans l'article | – | réglages par défaut, `random_state=42` |
 
-Les deux sont des ensembles d'arbres de décision qui donnent une **probabilité par classe**, ce dont les mesures d'incertitude ont besoin.
+
+**Différence :**
+* RF : arbres indépendants construits en parallèles; chaque arbre vote, on fait la moyenne.
+* LGBM : arbres construits l'un après l'autre; chaque arbre corrige les erreurs des précédents; rglages par défaut dans l'article (avec *random_state=42*).
 
 ## 7. Les plis (folds) de la validation croisée
 Code officiel, ligne 137 : `StratifiedKFold(n_splits=10, random_state=42, shuffle=True)`.
