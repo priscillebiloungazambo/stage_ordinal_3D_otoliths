@@ -217,7 +217,7 @@ def main():
     args = a.parse_args()
 
     if args.csv is None:
-        df = pd.read_csv(URL_RED_WINE, sep=";")
+        df = pd.read_csv("winequality_red.csv ", sep=";")
         nom = args.nom or "RedWine"
     else:
         df = pd.read_csv(args.csv, sep=None, engine="python")
