@@ -1,7 +1,13 @@
+# environnement Python
 venvotoliths/
 __pycache__/
+.ipynb_checkpoints/
+
+# maillages 3D (trop lourds pour GitHub)
 *.ply
 *.obj
 *.stl
 *.zip
+
+# fichiers temporaires de LibreOffice
 .~lock*
